@@ -20,4 +20,4 @@ jobs:
         with:
           node-version: '24'
       - name: Audit the lockfile including development tools
-        run: npm audit --package-lock-only --ignore-scripts --audit-level=low
+        run: npm audit --package-lock-only --ignore-scripts --include=dev --audit-level=low
